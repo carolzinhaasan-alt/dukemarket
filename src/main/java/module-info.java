@@ -1,20 +1,25 @@
+
 module br.dev.evelyn.dukemarket.javafx {
+    
     requires javafx.controls;
     requires javafx.fxml;
     requires java.sql;
-    requires com.mysql.j;
+    requires java.logging;
+    requires java.base;
     
 
     opens br.dev.evelyn.dukemarket.javafx to javafx.fxml;
-    opens controller to javafx.fxml;
+    opens br.dev.evelyn.dukemarket.javafx.controller to javafx.fxml;
     
+    exports br.dev.evelyn.dukemarket.javafx.controller;
     exports br.dev.evelyn.dukemarket.javafx;
-    exports controller;
-    exports bean;
-    exports dao;
+    exports br.dev.evelyn.dukemarket.javafx.ClientesDAO;
+    exports br.dev.evelyn.dukemarket.javafx.model;
     exports connection;
+    
+    requires mysql.connector.j;
    
-    requires java.base;
+
 }
 
 

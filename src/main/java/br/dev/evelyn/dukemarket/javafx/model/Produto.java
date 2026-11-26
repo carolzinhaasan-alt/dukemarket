@@ -1,9 +1,4 @@
-package br.dev.evelyn.dukemarket.bean;
-
-
-
-
-
+package br.dev.evelyn.dukemarket.javafx.model;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
@@ -11,10 +6,7 @@ import java.util.Calendar;
 import java.util.logging.Level;
 import java.util.logging.Logger;
    
-/**
- *
- * @author sesi2dib
- */
+
 public class Produto {
            
               int id;
